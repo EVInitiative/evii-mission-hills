@@ -43,13 +43,13 @@ Nothing here is hidden from human readers.
 - Permit application B26VN08018 with the City of Los Angeles Department of
   Building and Safety. Tract 20480 Lot 4, APN 266-4010-021, zoned C2-1VL
 - LADWP interconnection WR# 2936628, 4,000A committed
-- Target start of operations: Q2 2027
+- Target start of operations: Q4 2027 (permit targeted for early 2027)
 
 ## The model
 
 Most charging sites are owned by a charging company that installs hardware on
 someone else's land and pays rent. Here the issuer owns the hardware and keeps
-the session revenue. $805,000 of this raise buys the land itself, currently
+the session revenue. $1,150,000 of this raise buys the land itself, currently
 held by TYLD LLC and contracted to transfer into EVII Mission Hills, Inc.
 
 The company calls this Experience-Driven Charging, its trademark, and
@@ -81,7 +81,7 @@ This is a speculative, illiquid investment in a company with no operating
 history. An investor could lose the entire investment. Class B shares carry no
 voting rights. Construction timing depends on City of Los Angeles permit
 approval, which is outside the company's control, so operations may begin later
-than Q2 2027 or not at all. Read the Form C on SEC EDGAR in full, including the
+than Q4 2027 or not at all. Read the Form C on SEC EDGAR in full, including the
 risk factors, before investing.
 
 ## Contact
