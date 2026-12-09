@@ -60,13 +60,13 @@
   "contactPoint": [
     {
       "@type": "ContactPoint",
-      "telephone": "+1-800-322-3159",
+      "telephone": "+1-888-300-6604",
       "contactType": "customer service",
       "availableLanguage": "English"
     },
     {
       "@type": "ContactPoint",
-      "telephone": "+1-424-786-5281",
+      "telephone": "+1-888-300-6604",
       "contactType": "sales",
       "availableLanguage": "English"
     }
@@ -2034,17 +2034,7 @@ html[data-theme="light"] div[style*="background:#000"] span[style*="var(--green)
   </div>
 </div>
 
-<!-- ALLOCATION SCARCITY. Depletion, not a clock. This one cannot expire wrong. -->
-<div class="alloc reveal alloc-pending" id="allocBox">
-  <div class="alloc-top">
-    <span class="alloc-lab">Round 3 allocation</span>
-    <span class="alloc-val"><span id="allocRaised" class="total_amount_display"></span> <span class="alloc-of">of $3,434,754 max</span></span>
-  </div>
-  <div class="alloc-track"><div class="alloc-fill" id="allocFill"></div></div>
-  <div class="alloc-note" id="allocNote">1,205,177 Class B shares available at $2.85. Every share sold is one fewer at this price.</div>
-</div>
-
-    <!-- BONUS TIERS (per Form C) -->
+<!-- BONUS TIERS (per Form C) -->
     <div class="tiers reveal">
       <div class="tier early"><div class="tier-pct">5%</div><div class="tier-amt">Early Bird</div><div class="tier-note">Any amount, first 30 days</div></div>
       <div class="tier"><div class="tier-pct">5%</div><div class="tier-amt">$5,000+</div><div class="tier-note">Bonus shares</div></div>
@@ -2196,6 +2186,8 @@ html[data-theme="light"] div[style*="background:#000"] span[style*="var(--green)
   <div class="section-label">What We Built</div>
   <h2 class="section-title">Nobody Else Is<br>Doing <span style="color:var(--green);">Any Of This.</span></h2>
   <div class="section-body" style="max-width:720px;"><p>Every other operator is installing chargers in a parking lot. We designed a destination and put the chargers in it.</p></div>
+
+  <figure class="pf-fig pf-wide"> <img src="https://assets.evinitiative.com/mission-hills/timeline/pullaway.jpg" loading="lazy" decoding="async" width="2000" height="1125" alt="Concept rendering of the Mission Hills hub: a car pulling away from the EV Initiative amenity building, with two wood-lined canopies over EV Initiative charging posts."> <figcaption>The stop is part of the trip. Concept rendering, not a photograph of a completed site. The final design follows the permit set.</figcaption> </figure>
 
   <div class="build-grid">
     <div class="bc">
@@ -2861,15 +2853,13 @@ html[data-theme="light"] .pl-note{color:#525c55 !important;}
       <span class="sb-dot" aria-hidden="true"></span>
       <span class="sb-accent">Round 3 Open</span><span class="sb-urg">Up to 20% bonus shares</span>
       <span class="sb-raise iw-pending" id="sbRaise"><span class="sb-raise-lab">Raised</span><span class="total_amount_display"></span></span>
-      <a class="sb-pill" href="sms:+14247865281">Text Us</a>
-      <a class="sb-pill" href="tel:+18003223159">Call Us</a>
+      <a class="sb-pill" href="tel:+18883006604">Call Us</a>
     </div>
     <a class="sb-cta" href="https://invest.issuanceexpress.com/evii-mission" target="_blank" rel="noopener noreferrer">Invest Now</a>
   </div>
   <div class="sb-mobile">
     <a class="sb-cta" href="https://invest.issuanceexpress.com/evii-mission" target="_blank" rel="noopener noreferrer">Invest Now</a>
-    <a class="sb-pill" href="sms:+14247865281">Text</a>
-    <a class="sb-pill" href="tel:+18003223159">Call</a>
+    <a class="sb-pill" href="tel:+18883006604">Call</a>
   </div>
 </div>
 <script>
@@ -2969,7 +2959,7 @@ html[data-theme="light"] .pl-note{color:#525c55 !important;}
    earlyBirdEnds : when the 5% Early Bird bonus stops. You control this
                    date, so it is safe to put a clock on it.
    earlyBirdOn   : set to false to retire the countdown entirely. The page
-                   keeps the amount-based tiers and the allocation bar.
+                   keeps the amount-based tiers.
 
    NOTE: there is deliberately no countdown on the round close itself.
    That depends on City permit approval, which we do not control, so the
@@ -3214,7 +3204,7 @@ window.EVII_APPLY_STATE = (function(){
    lands, and on a host where it never lands the rows would read "Investors:"
    followed by nothing, which looks like a broken page rather than a pending
    one. So each row stays out of the layout until it holds a real number.
-   A literal zero counts as no number, same rule the allocation bar uses. */
+   A literal zero counts as no number. */
 (function(){
   var rows=[].slice.call(document.querySelectorAll('.iw-total,.sb-raise'));
   if(!rows.length) return;
